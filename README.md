@@ -163,7 +163,7 @@ Surrogate-Model-Optimization/
 ## Author
 
 **Praneet Chinthala**
-- M.S. Data Analytics Engineering, George Mason University
+- B.Tech. Electronics and Computer Engineering, Mahindra University
 - Email: praneetreddy66@gmail.com
 - GitHub: [@praneetreddy3](https://github.com/praneetreddy3)
 
