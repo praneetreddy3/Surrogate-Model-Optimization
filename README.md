@@ -104,7 +104,7 @@ The training pipeline loads the generated dataset, normalizes features using Sta
 ## Installation
 
 ```bash
-pip install -r src/requirements.txt
+pip install -r requirements.txt
 ```
 
 **Note:** Gurobi requires a separate license. Academic licenses are available at [gurobi.com](https://www.gurobi.com/academia/academic-program-and-licenses/).
